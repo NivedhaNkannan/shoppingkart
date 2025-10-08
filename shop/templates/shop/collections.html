@@ -1,0 +1,26 @@
+{% extends 'shop/layouts/main.html' %}
+
+{% block title %}
+<title>Online Shopping | collections</title>
+{% endblock title %}
+
+{% block content %}
+    <div class="container" >
+        <section class="py-5 text-center container" style="margin-top: 70px;">
+            <div class="row py-lg-5">
+                <div class="col-lg-6 col-md-8 mx-auto">
+                    <h1 class="fw-light">Bestsellers</h1>
+                    <P class="lead text-muted">Our most popular products on sale</P>
+                    <p>
+                        <a href="#" class="btn btn-primary my-2">Already User</a>
+                        <a href="#" class="btn btn-secondary my-2">Register</a>
+                    </p>
+                </div>
+            </div>
+            
+        </section>
+        {% include 'shop/inc/card.html' %}
+
+
+    </div>
+{% endblock content %}
